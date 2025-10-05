@@ -9,7 +9,7 @@ class Fixed
 	 public:
 		Fixed();
 		Fixed(const Fixed& copy);
-		Fixed& operator=(const Fixed& other);
+		Fixed& operator=(const Fixed& copy);
 		~Fixed();
 
 		int getRawBits( void ) const;
