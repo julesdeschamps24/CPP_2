@@ -25,6 +25,6 @@ class Fixed
 		static const int _fractional_bits = 8;
 };
 
-std::ostream& operator<<(std::ostream& os, const Fixed& fixed);
+std::ostream& operator<<(std::ostream& stream, const Fixed& fixed);
 
 #endif

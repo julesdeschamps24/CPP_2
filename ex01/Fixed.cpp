@@ -47,7 +47,7 @@ int Fixed::getRawBits( void ) const {
 
 
 
-std::ostream& operator<<(std::ostream& os, const Fixed& fixed) {
-	os << fixed.toFloat();
-	return os;
+std::ostream& operator<<(std::ostream& stream, const Fixed& fixed) {
+	stream << fixed.toFloat();
+	return stream;
 }
