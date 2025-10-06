@@ -24,6 +24,7 @@ Fixed& Fixed::operator=(const Fixed& copy) {
 
 Fixed::~Fixed() {};
 
+
 bool Fixed::operator>(const Fixed& other) const {
 	return(getRawBits() > other.getRawBits());
 };
@@ -117,6 +118,7 @@ float Fixed::toFloat( void ) const {
 int Fixed::getRawBits( void ) const {
 	return (_nb);
 };
+
 
 std::ostream& operator<<(std::ostream& stream, const Fixed& fixed) {
 	stream << fixed.toFloat();
