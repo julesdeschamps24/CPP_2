@@ -12,12 +12,12 @@ Fixed::Fixed(const Fixed& copy) {
 
 Fixed::Fixed(const int integer){
 	std::cout << "Int constructor called" << std::endl;
-	_nb = integer << _fractional_bits;
+	_nb = integer << 8;
 };
 
 Fixed::Fixed(const float floating_num) {
 	std::cout << "Float constructor called" << std::endl;
-	_nb = (floating_num * (1 << _fractional_bits));
+	_nb = (roundf(floating_num * (1 << _fractional_bits)));
 }
 
 Fixed& Fixed::operator=(const Fixed& copy) {
@@ -44,7 +44,6 @@ float Fixed::toFloat( void ) const {
 int Fixed::getRawBits( void ) const {
 	return (_nb);
 };
-
 
 
 std::ostream& operator<<(std::ostream& stream, const Fixed& fixed) {
