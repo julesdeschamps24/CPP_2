@@ -13,7 +13,7 @@ class Fixed
 		~Fixed();
 
 		int getRawBits( void ) const;
-		void setRawsBits( int const raw );
+		void setRawBits( int const raw );
 
 	 private:
 		int _fixed_point_value;
