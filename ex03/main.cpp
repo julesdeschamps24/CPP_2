@@ -1,6 +1,6 @@
 #include "Point.hpp"
 
-bool bsp(Point const a, Point const b, Point const c, Point const p);
+bool bsp(Point const a, Point const b, Point const c, Point const point);
 
 static void check(char const* situation,
                   Point const& A, Point const& B, Point const& C,

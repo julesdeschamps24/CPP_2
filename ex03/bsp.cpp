@@ -8,10 +8,10 @@ static Fixed cross_product(Point const &A, Point const &B, Point const &P) {
 	return ((ABx * APy) - (ABy * APx));
 }
 
-bool bsp(Point const a, Point const b, Point const c, Point const p) {
-	Fixed AB = cross_product(a, b, p);
-	Fixed BC = cross_product(b, c, p);
-	Fixed CA = cross_product(c, a, p);
+bool bsp(Point const a, Point const b, Point const c, Point const point) {
+	Fixed AB = cross_product(a, b, point);
+	Fixed BC = cross_product(b, c, point);
+	Fixed CA = cross_product(c, a, point);
 
 	Fixed zero(0);
 	if(AB == zero || BC == zero || CA == zero)
