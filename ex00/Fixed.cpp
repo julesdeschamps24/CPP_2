@@ -28,7 +28,7 @@ int Fixed::getRawBits( void ) const {
 	return (_fixed_point_value);
 };
 
-void Fixed::setRawsBits( int const raw ){
+void Fixed::setRawBits( int const raw ){
 	_fixed_point_value = raw;
 };
 
